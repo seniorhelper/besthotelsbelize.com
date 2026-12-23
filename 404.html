@@ -207,7 +207,7 @@ img{max-width:100%;display:block}
 .foot .net span{font-size:.82rem}
 .foot .legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);
   display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.84rem;color:rgba(246,239,226,.6)}
-.foot .legal a{display:inline}
+.foot .legal a,.foot .net a{display:inline;font-size:inherit}
 
 /* ---- REVEAL ---- */
 .reveal{opacity:0;transform:translateY(22px);transition:.7s cubic-bezier(.2,.7,.2,1)}
@@ -222,6 +222,7 @@ img{max-width:100%;display:block}
   .nav-links.open{right:0}
   .nav-links a.glass{color:#fff;text-align:center;font-size:1.1rem;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2)}
   .burger{display:flex;z-index:80}
+  nav:has(.nav-links.open) .burger span{background:#fff}
   .foot .cols{grid-template-columns:1fr 1fr}
   .adband .adcap h4{font-size:1.2rem}
 }
